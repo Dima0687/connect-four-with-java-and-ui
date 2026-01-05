@@ -1,0 +1,1 @@
+rootProject.name = "connect-four-with-java-and-ui"
